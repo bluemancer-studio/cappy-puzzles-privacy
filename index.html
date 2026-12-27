@@ -9,11 +9,15 @@ body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1.062
 h1, h2 { line-height: 1.25; }
 h2 { margin-top: 2.5rem; }
 a { color: #1f6f8b; overflow-wrap: anywhere; }
+body:has(#en:target) #pt, body:has(#pt:target) #en { display: none; }
+@supports selector(:has(a)) { section { scroll-margin-top: 100vh; } }
 </style>
 </head>
 <body>
 <h1>Cappy Puzzles</h1>
 <p>Política de privacidade / Privacy policy</p>
+<nav><a href="#pt" lang="pt-BR">Português</a> · <a href="#en" lang="en">English</a></nav>
+<section id="pt" lang="pt-BR">
 <h2>Em português</h2>
 <p>O Cappy Puzzles não tem contas nem ferramentas de análise. O jogo em si não guarda dados pessoais fora do seu aparelho; a loja e os anúncios são serviços da Google, descritos abaixo.</p>
 <p>O jogo é para pessoas de 13 anos ou mais e não é dirigido a crianças menores.</p>
@@ -23,6 +27,8 @@ a { color: #1f6f8b; overflow-wrap: anywhere; }
 <p>O progresso, as opções e um registro das jogadas usado para corrigir problemas ficam só no aparelho. Se o backup do Android estiver ligado, o sistema pode incluir esses arquivos no backup da sua conta Google, segundo as regras do Google. Desinstalar o app apaga os arquivos do aparelho.</p>
 <p>Se o uso de dados mudar, esta política muda antes.</p>
 <p>Contato: <a href="mailto:bluemancerstudio@gmail.com">bluemancerstudio@gmail.com</a></p>
+</section>
+<section id="en" lang="en">
 <h2>In English</h2>
 <p>Cappy Puzzles has no accounts and no analytics tools. The game itself keeps no personal data outside your device; the store and the ads are Google services, described below.</p>
 <p>The game is for people of 13 and older and is not directed at younger children.</p>
@@ -32,5 +38,6 @@ a { color: #1f6f8b; overflow-wrap: anywhere; }
 <p>Your progress, your settings and a log of moves used to fix problems stay on your device. If Android backup is on, the system may include these files in your Google account backup, under Google's terms. Uninstalling the app deletes the files from the device.</p>
 <p>If the use of data changes, this policy will change first.</p>
 <p>Contact: <a href="mailto:bluemancerstudio@gmail.com">bluemancerstudio@gmail.com</a></p>
+</section>
 </body>
 </html>
